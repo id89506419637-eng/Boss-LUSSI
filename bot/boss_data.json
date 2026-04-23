@@ -1,0 +1,93 @@
+{
+  "tasks": {
+    "today": [
+      {
+        "text": "Test Task",
+        "done": false,
+        "added": "2026-04-02T13:03:38.079525",
+        "carried_from": "2026-04-03"
+      }
+    ],
+    "backlog": [],
+    "done_archive": [],
+    "last_date": "2026-04-04"
+  },
+  "ideas": [
+    {
+      "text": "добавь физическую нагрузку и чтение книги каждый день",
+      "added": "2026-04-02T13:08:44.590121"
+    }
+  ],
+  "clients": [
+    {
+      "name": "Оля",
+      "project": "Окна и двери",
+      "contact": "",
+      "status": "Обратился",
+      "added": "2026-04-02T13:09:07.099280",
+      "history": []
+    }
+  ],
+  "projects": [
+    {
+      "name": "Парсер товаров/ниш",
+      "progress": 10,
+      "status": "in_progress",
+      "deadline": "2026-04-03",
+      "folder": "Parser tovarow",
+      "started": "2026-03-30"
+    },
+    {
+      "name": "Бот-анализатор Авито",
+      "progress": 0,
+      "status": "pending",
+      "deadline": "2026-04-10",
+      "folder": "New Bot",
+      "started": null
+    },
+    {
+      "name": "Бот-поиск фабрик",
+      "progress": 0,
+      "status": "pending",
+      "deadline": "2026-04-18",
+      "folder": null,
+      "started": null
+    },
+    {
+      "name": "Калькулятор поставки",
+      "progress": 0,
+      "status": "done",
+      "deadline": null,
+      "folder": "Kalkulator",
+      "started": null
+    },
+    {
+      "name": "Бот БОСС",
+      "progress": 21,
+      "status": "in_progress",
+      "deadline": "2026-04-03",
+      "folder": "BOSS",
+      "started": "2026-04-01"
+    }
+  ],
+  "reminders": [],
+  "daily_log": {
+    "2026-04-02": {
+      "energy": 10
+    },
+    "2026-04-03": {
+      "energy": 4
+    }
+  },
+  "settings": {
+    "morning_time": "09:00",
+    "evening_time": "21:00",
+    "timezone": "Europe/Moscow"
+  },
+  "pomodoro": {
+    "today_count": 0,
+    "today_minutes": 0,
+    "last_date": "2026-04-04"
+  },
+  "events": []
+}
